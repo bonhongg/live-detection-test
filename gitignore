@@ -1,0 +1,17 @@
+# Python virtual environment
+yolo-env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights (downloaded automatically, no need to commit)
+*.pt
+
+# Ultralytics output folders
+runs/
+
+# macOS
+.DS_Store
